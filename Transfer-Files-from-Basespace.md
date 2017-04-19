@@ -1,5 +1,3 @@
-# Transfer Files from Basespace
-
 This workflow will show you how to mount your BaseSpace account on the HPC server so you can copy files (Projects and Runs) from your BaseSpace account to the server storage for processing. 
 
 BaseMount Help Page:
