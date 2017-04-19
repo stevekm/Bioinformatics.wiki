@@ -5,7 +5,9 @@ BaseMount Help Page:
 https://help.basespace.illumina.com/articles/descriptive/introduction-to-basemount/
 
 Before you start:
-- log into your Basespace account in a web browser
+- log into your [Basespace account](https://login.illumina.com/platform-services-manager/?rURL=https://basespace.illumina.com&clientId=basespace&clientVars=aHR0cHM6Ly9iYXNlc3BhY2UuaWxsdW1pbmEuY29tLw&redirectMethod=GET#/) in a web browser
+<img width="400" alt="screen shot 2017-04-19 at 4 10 18 pm" src="https://cloud.githubusercontent.com/assets/10505524/25200007/dffb568c-251a-11e7-83aa-7ce62b6c46bf.png">
+
 - make sure your account has loaded the associated group that has your desired projects
   - e.g. if your project is under your Personal account, then switch to your Personal account in BaseSpace before you start
 
